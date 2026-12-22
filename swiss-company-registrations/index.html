@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>New company registrations in Switzerland by canton, 2025-2026 (open data)</title>
+<meta name="description" content="Monthly new company registrations in Switzerland by canton, January 2025 to November 2026, counted from the public SHAB gazette. Free CSV files.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://devlollc.github.io/swiss-company-registrations/">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "Dataset", "name": "New company registrations in Switzerland by canton and month", "description": "Monthly counts of new entries, changes and deletions in the Swiss commercial register, by canton, January 2025 to November 2026, counted from the public SHAB gazette. Counts only, no company or person names.", "url": "https://devlollc.github.io/swiss-company-registrations/", "license": "https://creativecommons.org/licenses/by/4.0/", "temporalCoverage": "2025-01/2026-11", "spatialCoverage": "Switzerland", "dateModified": "2026-12-22", "isAccessibleForFree": true, "creator": {"@type": "Organization", "name": "devlo", "url": "https://devlo.ch/"}, "isBasedOn": "https://www.shab.ch/", "distribution": [{"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://devlollc.github.io/swiss-company-registrations/monthly-by-canton.csv"}, {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://devlollc.github.io/swiss-company-registrations/monthly-switzerland.csv"}]}
+</script>
+<style>body{font:16px/1.55 system-ui,sans-serif;max-width:46rem;margin:2.5rem auto;padding:0 1rem;color:#1a1a1a}h1{font-size:1.6rem}h2{margin-top:2rem;font-size:1.15rem}a{color:#0b5cad}li{margin:.5rem 0}.t{overflow-x:auto}table{border-collapse:collapse;width:100%}th,td{padding:.35rem .6rem;border-bottom:1px solid #ddd;text-align:right;white-space:nowrap}th:first-child,td:first-child,.c td:nth-child(2),.c th:nth-child(2){text-align:left}</style>
+</head>
+<body>
+<p><a href="https://devlollc.github.io/">devlo open source and research</a></p>
+<h1>New company registrations in Switzerland by canton and month</h1>
+<p>Switzerland recorded 46,504 new commercial-register entries from February to November 2026, against 45,956 in the same ten months of 2025 (+1.2 %). Zurich (8,649), Vaud (4,301) and Bern (3,723) account for 36 % of them.</p>
+<p>The figures are counts of publications in the Swiss Official Gazette of Commerce (SHAB, FOSC, FUSC). They contain no company name and no person's name.</p>
+
+<h2>Download</h2>
+<ul>
+<li><a href="monthly-by-canton.csv">monthly-by-canton.csv</a>: new entries per canton and month, January 2025 to November 2026.</li>
+<li><a href="monthly-switzerland.csv">monthly-switzerland.csv</a>: new entries, changes and deletions for the whole country per month.</li>
+<li><a href="build.py">build.py</a>: the script that rebuilds both files with the open-source package <a href="https://github.com/devlollc/swiss-shab-signals">swiss-shab-signals</a>.</li>
+</ul>
+
+<h2>New entries by canton, February to November</h2>
+<div class="t"><table class="c">
+<tr><th>Rank</th><th>Canton</th><th>2026</th><th>2025</th><th>Change</th></tr>
+<tr><td>1</td><td>Zurich (ZH)</td><td>8,649</td><td>8,583</td><td>+0.8 %</td></tr>
+<tr><td>2</td><td>Vaud (VD)</td><td>4,301</td><td>4,324</td><td>-0.5 %</td></tr>
+<tr><td>3</td><td>Bern (BE)</td><td>3,723</td><td>3,604</td><td>+3.3 %</td></tr>
+<tr><td>4</td><td>Geneva (GE)</td><td>3,632</td><td>3,862</td><td>-6.0 %</td></tr>
+<tr><td>5</td><td>Aargau (AG)</td><td>3,031</td><td>2,857</td><td>+6.1 %</td></tr>
+<tr><td>6</td><td>Zug (ZG)</td><td>2,909</td><td>3,071</td><td>-5.3 %</td></tr>
+<tr><td>7</td><td>St. Gallen (SG)</td><td>2,417</td><td>2,310</td><td>+4.6 %</td></tr>
+<tr><td>8</td><td>Valais (VS)</td><td>2,363</td><td>2,213</td><td>+6.8 %</td></tr>
+<tr><td>9</td><td>Lucerne (LU)</td><td>2,061</td><td>1,974</td><td>+4.4 %</td></tr>
+<tr><td>10</td><td>Ticino (TI)</td><td>2,024</td><td>1,901</td><td>+6.5 %</td></tr>
+<tr><td>11</td><td>Fribourg (FR)</td><td>1,651</td><td>1,692</td><td>-2.4 %</td></tr>
+<tr><td>12</td><td>Schwyz (SZ)</td><td>1,357</td><td>1,315</td><td>+3.2 %</td></tr>
+<tr><td>13</td><td>Thurgau (TG)</td><td>1,248</td><td>1,305</td><td>-4.4 %</td></tr>
+<tr><td>14</td><td>Basel-Landschaft (BL)</td><td>1,247</td><td>1,188</td><td>+5.0 %</td></tr>
+<tr><td>15</td><td>Solothurn (SO)</td><td>1,159</td><td>1,090</td><td>+6.3 %</td></tr>
+<tr><td>16</td><td>Basel-Stadt (BS)</td><td>1,131</td><td>1,149</td><td>-1.6 %</td></tr>
+<tr><td>17</td><td>Graubünden (GR)</td><td>1,003</td><td>949</td><td>+5.7 %</td></tr>
+<tr><td>18</td><td>Neuchâtel (NE)</td><td>801</td><td>747</td><td>+7.2 %</td></tr>
+<tr><td>19</td><td>Schaffhausen (SH)</td><td>365</td><td>370</td><td>-1.4 %</td></tr>
+<tr><td>20</td><td>Jura (JU)</td><td>351</td><td>317</td><td>+10.7 %</td></tr>
+<tr><td>21</td><td>Nidwalden (NW)</td><td>260</td><td>293</td><td>-11.3 %</td></tr>
+<tr><td>22</td><td>Appenzell Ausserrhoden (AR)</td><td>250</td><td>244</td><td>+2.5 %</td></tr>
+<tr><td>23</td><td>Glarus (GL)</td><td>186</td><td>168</td><td>+10.7 %</td></tr>
+<tr><td>24</td><td>Obwalden (OW)</td><td>162</td><td>193</td><td>-16.1 %</td></tr>
+<tr><td>25</td><td>Uri (UR)</td><td>120</td><td>116</td><td>+3.4 %</td></tr>
+<tr><td>26</td><td>Appenzell Innerrhoden (AI)</td><td>103</td><td>121</td><td>-14.9 %</td></tr>
+<tr><td></td><td><strong>Switzerland</strong></td><td><strong>46,504</strong></td><td><strong>45,956</strong></td><td><strong>+1.2 %</strong></td></tr>
+</table></div>
+
+<h2>Switzerland per month</h2>
+<div class="t"><table>
+<tr><th>Month</th><th>New entries</th><th>Changes</th><th>Deletions</th></tr>
+<tr><td>2025-01</td><td>4,260</td><td>17,440</td><td>2,677</td></tr>
+<tr><td>2025-02</td><td>4,816</td><td>18,827</td><td>2,768</td></tr>
+<tr><td>2025-03</td><td>4,907</td><td>17,689</td><td>2,883</td></tr>
+<tr><td>2025-04</td><td>4,554</td><td>16,714</td><td>3,253</td></tr>
+<tr><td>2025-05</td><td>4,577</td><td>16,779</td><td>2,902</td></tr>
+<tr><td>2025-06</td><td>4,697</td><td>17,630</td><td>3,096</td></tr>
+<tr><td>2025-07</td><td>4,988</td><td>20,611</td><td>3,132</td></tr>
+<tr><td>2025-08</td><td>3,856</td><td>15,569</td><td>2,111</td></tr>
+<tr><td>2025-09</td><td>4,212</td><td>18,246</td><td>2,664</td></tr>
+<tr><td>2025-10</td><td>4,805</td><td>19,406</td><td>2,954</td></tr>
+<tr><td>2025-11</td><td>4,544</td><td>18,130</td><td>2,554</td></tr>
+<tr><td>2025-12</td><td>5,438</td><td>21,607</td><td>2,977</td></tr>
+<tr><td>2026-01</td><td>4,405</td><td>20,211</td><td>3,031</td></tr>
+<tr><td>2026-02</td><td>4,968</td><td>18,975</td><td>2,808</td></tr>
+<tr><td>2026-03</td><td>5,293</td><td>21,721</td><td>3,092</td></tr>
+<tr><td>2026-04</td><td>4,574</td><td>19,100</td><td>2,663</td></tr>
+<tr><td>2026-05</td><td>3,999</td><td>16,384</td><td>2,782</td></tr>
+<tr><td>2026-06</td><td>5,299</td><td>20,998</td><td>4,100</td></tr>
+<tr><td>2026-07</td><td>4,838</td><td>20,657</td><td>3,245</td></tr>
+<tr><td>2026-08</td><td>3,887</td><td>15,813</td><td>2,487</td></tr>
+<tr><td>2026-09</td><td>4,453</td><td>19,043</td><td>2,539</td></tr>
+<tr><td>2026-10</td><td>4,635</td><td>20,181</td><td>2,854</td></tr>
+<tr><td>2026-11</td><td>4,558</td><td>19,208</td><td>2,770</td></tr>
+</table></div>
+
+<h2>How it is counted</h2>
+<ul>
+<li>Source: the public <a href="https://www.shab.ch/">SHAB</a> portal, commercial-register section. New entries are sub-section HR01, changes HR02, deletions HR03. Read on 22 December 2026.</li>
+<li>A month is the publication month, which follows the register entry by a few days.</li>
+<li>All legal forms are included, sole proprietorships too. A company that moves to another canton can appear as a new entry there.</li>
+<li>January is left out of the comparison: in January 2025 and January 2026 the portal returns 26 and 52 more entries when it is asked canton by canton than for the whole country. In the other 21 months both counts are equal. The CSV files keep January as the portal returns it.</li>
+</ul>
+
+<h2>Reuse</h2>
+<p>The tables are free to reuse under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, with a link to this page. The underlying publications belong to the Swiss Confederation. Compiled by <a href="https://devlo.ch/en">devlo</a>, a Swiss B2B prospecting agency.</p>
+</body>
+</html>
